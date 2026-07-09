@@ -1,2 +1,14 @@
+# Packaged releases (create locally for ESOUI upload)
 *.zip
-*_sv.lua
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+**/desktop.ini
+
+# Editor
+*.swp
+*~
+
+*.pyc

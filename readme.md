@@ -18,4 +18,8 @@ See `eso-dev/_research/notes/name-anonymization-research.md` for how this was de
 
 ## Dev setup
 
-This repo folder is the addon folder (zip it as-is to publish). Run `ToggleSoftLink.ps1` to symlink it into the live AddOns folder for testing.
+```
+python scripts/deploy.py            # copy into the live AddOns folder for testing
+python scripts/deploy.py --dry-run  # preview what would be copied
+python scripts/make-zip.py          # build WeAreNameless-<version>.zip for ESOUI/Minion
+```
