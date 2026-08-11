@@ -10,6 +10,9 @@
 ## Version: 0.1.0
 ## Author: FirewoodDoge
 ## APIVersion: 101050
+## DependsOn: LibAddonMenu-2.0>=43
 ## Description: Anonymizes other players' names in group frames, the reticle/target frame, and the interact prompt (for streaming/recording privacy).
+## SavedVariables: WeAreNamelessSavedVars
 
 WeAreNameless.lua
+WeAreNamelessSettings.lua
